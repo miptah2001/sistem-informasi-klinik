@@ -81,7 +81,7 @@ Sistem Informasi Klinik berbasis web yang dirancang untuk mendigitalkan operasio
 
 ---
 ## 📸 Tampilan Aplikasi
-(clinic/public/screenshots/home.PNG)
+
 <center>
-  <img src="screenshots/home.PNG" width="600" alt="Landing Page Klinik Sehat">
+  <img src="public/screenshots/home.PNG" width="600" alt="Landing Page Klinik Sehat">
 </center>
